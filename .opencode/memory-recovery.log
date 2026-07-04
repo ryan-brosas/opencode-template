@@ -1,0 +1,282 @@
+[2026-07-04T21:04:19.138Z] [memory-db] Database recovery triggered: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:04:19.138Z] [memory-db] Recovery failed: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:04:19.151Z] [memory-db] Database recovery triggered: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:04:19.151Z] [memory-db] Recovery failed: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:04:19.166Z] [memory-db] Database recovery triggered: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:04:19.166Z] [memory-db] Recovery failed: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:04:19.242Z] [memory-db] Database recovery triggered: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:04:19.242Z] [memory-db] Recovery failed: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:04:19.277Z] [memory-db] Database recovery triggered: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:04:19.277Z] [memory-db] Recovery failed: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:04:19.349Z] [memory-db] Database recovery triggered: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:04:19.349Z] [memory-db] Recovery failed: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:04:19.359Z] [memory-db] Database recovery triggered: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:04:19.359Z] [memory-db] Recovery failed: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:04:19.374Z] [memory-db] Database recovery triggered: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:04:19.374Z] [memory-db] Recovery failed: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:04:19.376Z] [memory-db] Database recovery triggered: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:04:19.376Z] [memory-db] Recovery failed: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:04:57.701Z] [memory-db] Database recovery triggered: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:04:57.701Z] [memory-db] Recovery failed: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:04:57.705Z] [memory-db] Database recovery triggered: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:04:57.705Z] [memory-db] Recovery failed: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:04:57.715Z] [memory-db] Database recovery triggered: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:04:57.715Z] [memory-db] Recovery failed: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:04:57.742Z] [memory-db] Database recovery triggered: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:04:57.742Z] [memory-db] Recovery failed: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:04:57.771Z] [memory-db] Database recovery triggered: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:04:57.771Z] [memory-db] Recovery failed: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:04:57.779Z] [memory-db] Database recovery triggered: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:04:57.779Z] [memory-db] Recovery failed: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:04:57.781Z] [memory-db] Database recovery triggered: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:04:57.781Z] [memory-db] Recovery failed: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:04:57.783Z] [memory-db] Database recovery triggered: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:04:57.783Z] [memory-db] Recovery failed: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:06:48.040Z] [memory-db] Database recovery triggered: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:06:48.040Z] [memory-db] Recovery failed: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:06:48.045Z] [memory-db] Database recovery triggered: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:06:48.045Z] [memory-db] Recovery failed: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:06:48.054Z] [memory-db] Database recovery triggered: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:06:48.054Z] [memory-db] Recovery failed: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:06:48.083Z] [memory-db] Database recovery triggered: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:06:48.083Z] [memory-db] Recovery failed: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:06:48.111Z] [memory-db] Database recovery triggered: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:06:48.111Z] [memory-db] Recovery failed: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:07:10.575Z] [memory-db] Database recovery triggered: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:07:10.575Z] [memory-db] Recovery failed: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:07:10.915Z] [memory-db] Database recovery triggered: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:07:10.915Z] [memory-db] Recovery failed: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:07:10.921Z] [memory-db] Database recovery triggered: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:07:10.921Z] [memory-db] Recovery failed: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:07:10.926Z] [memory-db] Database recovery triggered: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:07:10.926Z] [memory-db] Recovery failed: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:07:10.937Z] [memory-db] Database recovery triggered: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:07:10.937Z] [memory-db] Recovery failed: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:07:11.167Z] [memory-db] Database recovery triggered: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:07:11.167Z] [memory-db] Recovery failed: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:07:16.238Z] [memory-db] Database recovery triggered: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:07:16.238Z] [memory-db] Recovery failed: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:07:19.674Z] [memory-db] Database recovery triggered: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:07:19.674Z] [memory-db] Recovery failed: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:07:19.679Z] [memory-db] Database recovery triggered: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:07:19.679Z] [memory-db] Recovery failed: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:07:19.687Z] [memory-db] Database recovery triggered: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:07:19.687Z] [memory-db] Recovery failed: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:07:19.698Z] [memory-db] Database recovery triggered: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:07:19.698Z] [memory-db] Recovery failed: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:07:19.846Z] [memory-db] Database recovery triggered: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:07:19.846Z] [memory-db] Recovery failed: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:07:59.628Z] [memory-db] Database recovery triggered: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:07:59.628Z] [memory-db] Recovery failed: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:07:59.646Z] [memory-db] Database recovery triggered: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:07:59.646Z] [memory-db] Recovery failed: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:08:00.071Z] [memory-db] Database recovery triggered: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:08:00.071Z] [memory-db] Recovery failed: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:08:00.076Z] [memory-db] Database recovery triggered: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:08:00.076Z] [memory-db] Recovery failed: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:08:00.081Z] [memory-db] Database recovery triggered: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:08:00.081Z] [memory-db] Recovery failed: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:08:00.092Z] [memory-db] Database recovery triggered: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:08:00.092Z] [memory-db] Recovery failed: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:08:00.487Z] [memory-db] Database recovery triggered: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:08:00.487Z] [memory-db] Recovery failed: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:08:15.208Z] [memory-db] Database recovery triggered: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:08:15.208Z] [memory-db] Recovery failed: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:08:16.358Z] [memory-db] Database recovery triggered: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:08:16.358Z] [memory-db] Recovery failed: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:08:20.812Z] [memory-db] Database recovery triggered: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:08:20.812Z] [memory-db] Recovery failed: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:08:20.889Z] [memory-db] Database recovery triggered: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:08:20.889Z] [memory-db] Recovery failed: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:08:21.283Z] [memory-db] Database recovery triggered: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:08:21.283Z] [memory-db] Recovery failed: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:08:21.343Z] [memory-db] Database recovery triggered: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:08:21.343Z] [memory-db] Recovery failed: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:08:21.539Z] [memory-db] Database recovery triggered: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:08:21.539Z] [memory-db] Recovery failed: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:08:21.568Z] [memory-db] Database recovery triggered: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:08:21.568Z] [memory-db] Recovery failed: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:08:31.880Z] [memory-db] Database recovery triggered: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:08:31.880Z] [memory-db] Recovery failed: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:08:31.882Z] [memory-db] Database recovery triggered: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:08:31.882Z] [memory-db] Recovery failed: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:08:31.885Z] [memory-db] Database recovery triggered: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:08:31.885Z] [memory-db] Recovery failed: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:08:31.894Z] [memory-db] Database recovery triggered: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:08:31.894Z] [memory-db] Recovery failed: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:08:32.071Z] [memory-db] Database recovery triggered: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:08:32.071Z] [memory-db] Recovery failed: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:08:42.042Z] [memory-db] Database recovery triggered: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:08:42.042Z] [memory-db] Recovery failed: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:08:42.423Z] [memory-db] Database recovery triggered: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:08:42.424Z] [memory-db] Recovery failed: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:08:42.425Z] [memory-db] Database recovery triggered: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:08:42.425Z] [memory-db] Recovery failed: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:08:42.428Z] [memory-db] Database recovery triggered: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:08:42.428Z] [memory-db] Recovery failed: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:08:42.436Z] [memory-db] Database recovery triggered: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:08:42.437Z] [memory-db] Recovery failed: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:08:42.591Z] [memory-db] Database recovery triggered: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:08:42.591Z] [memory-db] Recovery failed: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:08:55.762Z] [memory-db] Database recovery triggered: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:08:55.762Z] [memory-db] Recovery failed: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:08:55.764Z] [memory-db] Database recovery triggered: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:08:55.764Z] [memory-db] Recovery failed: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:08:55.767Z] [memory-db] Database recovery triggered: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:08:55.767Z] [memory-db] Recovery failed: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:08:55.775Z] [memory-db] Database recovery triggered: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:08:55.775Z] [memory-db] Recovery failed: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:08:56.157Z] [memory-db] Database recovery triggered: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:08:56.157Z] [memory-db] Recovery failed: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:09:01.061Z] [memory-db] Database recovery triggered: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:09:01.061Z] [memory-db] Recovery failed: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:09:01.270Z] [memory-db] Database recovery triggered: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:09:01.270Z] [memory-db] Recovery failed: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:09:01.273Z] [memory-db] Database recovery triggered: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:09:01.273Z] [memory-db] Recovery failed: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:09:01.277Z] [memory-db] Database recovery triggered: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:09:01.277Z] [memory-db] Recovery failed: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:09:01.286Z] [memory-db] Database recovery triggered: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:09:01.286Z] [memory-db] Recovery failed: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:09:01.441Z] [memory-db] Database recovery triggered: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:09:01.442Z] [memory-db] Recovery failed: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:09:15.636Z] [memory-db] Database recovery triggered: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:09:15.636Z] [memory-db] Recovery failed: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:09:15.640Z] [memory-db] Database recovery triggered: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:09:15.640Z] [memory-db] Recovery failed: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:09:15.644Z] [memory-db] Database recovery triggered: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:09:15.644Z] [memory-db] Recovery failed: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:09:15.654Z] [memory-db] Database recovery triggered: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:09:15.654Z] [memory-db] Recovery failed: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:09:15.802Z] [memory-db] Database recovery triggered: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:09:15.802Z] [memory-db] Recovery failed: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:09:21.695Z] [memory-db] Database recovery triggered: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:09:21.696Z] [memory-db] Recovery failed: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:09:21.701Z] [memory-db] Database recovery triggered: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:09:21.701Z] [memory-db] Recovery failed: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:09:21.707Z] [memory-db] Database recovery triggered: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:09:21.707Z] [memory-db] Recovery failed: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:09:21.717Z] [memory-db] Database recovery triggered: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:09:21.717Z] [memory-db] Recovery failed: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:09:21.864Z] [memory-db] Database recovery triggered: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:09:21.864Z] [memory-db] Recovery failed: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:09:28.912Z] [memory-db] Database recovery triggered: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:09:28.912Z] [memory-db] Recovery failed: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:09:28.915Z] [memory-db] Database recovery triggered: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:09:28.915Z] [memory-db] Recovery failed: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:09:28.918Z] [memory-db] Database recovery triggered: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:09:28.918Z] [memory-db] Recovery failed: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:09:29.837Z] [memory-db] Database recovery triggered: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:09:29.837Z] [memory-db] Recovery failed: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:09:29.839Z] [memory-db] Database recovery triggered: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:09:29.839Z] [memory-db] Recovery failed: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:09:29.847Z] [memory-db] Database recovery triggered: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:09:29.847Z] [memory-db] Recovery failed: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:09:29.856Z] [memory-db] Database recovery triggered: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:09:29.856Z] [memory-db] Recovery failed: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:09:29.952Z] [memory-db] Database recovery triggered: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:09:29.952Z] [memory-db] Recovery failed: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:09:54.630Z] [memory-db] Database recovery triggered: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:09:54.630Z] [memory-db] Recovery failed: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:09:55.722Z] [memory-db] Database recovery triggered: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:09:55.723Z] [memory-db] Recovery failed: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:10:06.339Z] [memory-db] Database recovery triggered: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:10:06.339Z] [memory-db] Recovery failed: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:10:06.342Z] [memory-db] Database recovery triggered: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:10:06.342Z] [memory-db] Recovery failed: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:10:06.345Z] [memory-db] Database recovery triggered: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:10:06.345Z] [memory-db] Recovery failed: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:10:06.355Z] [memory-db] Database recovery triggered: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:10:06.355Z] [memory-db] Recovery failed: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:10:06.514Z] [memory-db] Database recovery triggered: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:10:06.514Z] [memory-db] Recovery failed: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:10:34.343Z] [memory-db] Database recovery triggered: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:10:34.344Z] [memory-db] Recovery failed: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:10:34.419Z] [memory-db] Database recovery triggered: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:10:34.419Z] [memory-db] Recovery failed: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:10:34.422Z] [memory-db] Database recovery triggered: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:10:34.422Z] [memory-db] Recovery failed: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:10:34.426Z] [memory-db] Database recovery triggered: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:10:34.426Z] [memory-db] Recovery failed: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:10:34.436Z] [memory-db] Database recovery triggered: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:10:34.436Z] [memory-db] Recovery failed: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:10:34.653Z] [memory-db] Database recovery triggered: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:10:34.653Z] [memory-db] Recovery failed: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:10:57.712Z] [memory-db] Database recovery triggered: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:10:57.712Z] [memory-db] Recovery failed: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:11:18.458Z] [memory-db] Database recovery triggered: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:11:18.458Z] [memory-db] Recovery failed: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:11:18.460Z] [memory-db] Database recovery triggered: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:11:18.460Z] [memory-db] Recovery failed: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:11:18.464Z] [memory-db] Database recovery triggered: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:11:18.464Z] [memory-db] Recovery failed: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:11:18.474Z] [memory-db] Database recovery triggered: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:11:18.475Z] [memory-db] Recovery failed: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:11:18.646Z] [memory-db] Database recovery triggered: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:11:18.646Z] [memory-db] Recovery failed: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:11:27.026Z] [memory-db] Database recovery triggered: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:11:27.026Z] [memory-db] Recovery failed: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:11:27.029Z] [memory-db] Database recovery triggered: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:11:27.029Z] [memory-db] Recovery failed: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:11:27.032Z] [memory-db] Database recovery triggered: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:11:27.032Z] [memory-db] Recovery failed: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:11:27.039Z] [memory-db] Database recovery triggered: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:11:27.039Z] [memory-db] Recovery failed: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:11:27.197Z] [memory-db] Database recovery triggered: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:11:27.197Z] [memory-db] Recovery failed: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:11:38.160Z] [memory-db] Database recovery triggered: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:11:38.160Z] [memory-db] Recovery failed: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:11:38.162Z] [memory-db] Database recovery triggered: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:11:38.162Z] [memory-db] Recovery failed: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:11:38.165Z] [memory-db] Database recovery triggered: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:11:38.165Z] [memory-db] Recovery failed: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:11:38.173Z] [memory-db] Database recovery triggered: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:11:38.173Z] [memory-db] Recovery failed: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:11:38.267Z] [memory-db] Database recovery triggered: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:11:38.267Z] [memory-db] Recovery failed: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:11:58.703Z] [memory-db] Database recovery triggered: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:11:58.703Z] [memory-db] Recovery failed: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:11:59.720Z] [memory-db] Database recovery triggered: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:11:59.720Z] [memory-db] Recovery failed: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:12:00.308Z] [memory-db] Database recovery triggered: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:12:00.308Z] [memory-db] Recovery failed: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:18:31.977Z] [memory-db] Database recovery triggered: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:18:31.977Z] [memory-db] Recovery failed: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:18:31.980Z] [memory-db] Database recovery triggered: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:18:31.980Z] [memory-db] Recovery failed: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:18:31.985Z] [memory-db] Database recovery triggered: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:18:31.985Z] [memory-db] Recovery failed: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:18:31.995Z] [memory-db] Database recovery triggered: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:18:31.995Z] [memory-db] Recovery failed: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:18:32.097Z] [memory-db] Database recovery triggered: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:18:32.097Z] [memory-db] Recovery failed: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:18:43.669Z] [memory-db] Database recovery triggered: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:18:43.669Z] [memory-db] Recovery failed: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:18:45.112Z] [memory-db] Database recovery triggered: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:18:45.112Z] [memory-db] Recovery failed: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:18:45.115Z] [memory-db] Database recovery triggered: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:18:45.115Z] [memory-db] Recovery failed: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:18:45.120Z] [memory-db] Database recovery triggered: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:18:45.120Z] [memory-db] Recovery failed: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:18:45.129Z] [memory-db] Database recovery triggered: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:18:45.129Z] [memory-db] Recovery failed: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:18:45.245Z] [memory-db] Database recovery triggered: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:18:45.245Z] [memory-db] Recovery failed: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:19:23.337Z] [memory-db] Database recovery triggered: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:19:23.337Z] [memory-db] Recovery failed: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:19:23.357Z] [memory-db] Database recovery triggered: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:19:23.358Z] [memory-db] Recovery failed: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:19:33.660Z] [memory-db] Database recovery triggered: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:19:33.660Z] [memory-db] Recovery failed: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:19:33.662Z] [memory-db] Database recovery triggered: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:19:33.662Z] [memory-db] Recovery failed: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:19:33.666Z] [memory-db] Database recovery triggered: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:19:33.666Z] [memory-db] Recovery failed: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:19:33.675Z] [memory-db] Database recovery triggered: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:19:33.675Z] [memory-db] Recovery failed: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:19:33.775Z] [memory-db] Database recovery triggered: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:19:33.775Z] [memory-db] Recovery failed: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:19:46.857Z] [memory-db] Database recovery triggered: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:19:46.858Z] [memory-db] Recovery failed: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:19:47.969Z] [memory-db] Database recovery triggered: ResolveMessage: No such built-in module: node:sqlite
+[2026-07-04T21:19:47.969Z] [memory-db] Recovery failed: ResolveMessage: No such built-in module: node:sqlite
